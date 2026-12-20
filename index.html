@@ -2,10 +2,10 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Sabor na Medida — Plataforma para confeitarias e padarias</title>
-<meta name="claude:search" content="Landing page do Sabor na Medida, uma plataforma online para confeitarias, padarias e doceiras venderem pela internet. Apresenta recursos como catálogo digital, encomendas, pagamento por Pix, chat com o cliente, controle financeiro e de estoque. Site de marketing com hero, lista de recursos, como funciona, público-alvo, depoimentos e chamada para ação, no estilo de uma página de produto SaaS, em tons de rosa e dourado.">
+<title>Sabor na Medida — Plataforma para confeitarias, padarias e cafeterias</title>
+<meta name="claude:search" content="Landing page do Sabor na Medida, uma plataforma online para confeiteiros, confeitarias, padarias, cafeterias e doceiras venderem pela internet. Apresenta recursos como catálogo digital, encomendas, pagamento por Pix, chat com o cliente, controle financeiro e de estoque. Site de marketing com hero, lista de recursos, como funciona, público-alvo, depoimentos e chamada para ação, no estilo de uma página de produto SaaS, em tons de rosa e dourado.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A plataforma completa para a sua confeitaria ou padaria vender online: catálogo, encomendas, Pix, chat, estoque e controle do seu lucro — com a sua marca.">
+<meta name="description" content="A plataforma completa para a sua confeitaria, padaria ou cafeteria vender online: catálogo, encomendas, Pix, chat, estoque e controle do seu lucro — com a sua marca.">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,7 +49,7 @@
   .nav{position:sticky;top:0;z-index:50;background:rgba(255,247,250,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
   .nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
   .brand{display:flex;align-items:center;gap:11px;font-weight:800}
-  .brand img{height:36px;width:auto;display:block}
+  .brand img{width:40px;height:40px;border-radius:11px;box-shadow:var(--shadow-sm)}
   .brand b{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:1.18rem;font-weight:700}
   .brand b .m{color:var(--gold)}
   .nav-links{display:flex;align-items:center;gap:28px}
@@ -60,7 +60,7 @@
 </style>
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top"><img src="logo-full.png" alt="Sabor na Medida"></a>
+    <a class="brand" href="#top"><img src="logo.png" alt="Sabor na Medida"><b>Sabor na <span class="m">Medida</span></b></a>
     <nav class="nav-links">
       <a href="#recursos">Recursos</a>
       <a href="#como">Como funciona</a>
@@ -113,7 +113,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="reveal in">
-      <span class="eyebrow">✨ Plataforma para confeitarias e padarias</span>
+      <span class="eyebrow">✨ Plataforma para confeitarias, padarias e cafeterias</span>
       <h1>A sua confeitaria <span class="grad-text">profissional</span>, do catálogo ao Pix.</h1>
       <p class="lead">O <b>Sabor na Medida</b> reúne catálogo, encomendas, pagamento por Pix, chat com o cliente, estoque e o controle do seu lucro — tudo num só lugar, com a <b>sua marca</b> e o <b>seu link</b>.</p>
       <div class="hero-cta">
@@ -233,10 +233,12 @@
   .chip b{color:var(--pink)}
 </style>
 <section class="sec" id="publico"><div class="wrap">
-  <div class="sec-head reveal"><span class="eyebrow">Para quem é</span><h2>Feito para quem vive de fazer doce</h2><p>Se você vende pelo WhatsApp e quer profissionalizar, o Sabor na Medida é pra você.</p></div>
+  <div class="sec-head reveal"><span class="eyebrow">Para quem é</span><h2>Feito para quem vive de fazer doce</h2><p>Confeiteiros(as), confeitarias, padarias e cafeterias: se você vende pelo WhatsApp e quer profissionalizar, o Sabor na Medida é pra você.</p></div>
   <div class="pub-grid">
     <span class="chip reveal"><b>•</b> Confeitarias</span>
+    <span class="chip reveal"><b>•</b> Confeiteiros(as)</span>
     <span class="chip reveal"><b>•</b> Padarias</span>
+    <span class="chip reveal"><b>•</b> Cafeterias</span>
     <span class="chip reveal"><b>•</b> Doceiras</span>
     <span class="chip reveal"><b>•</b> Bolos no pote</span>
     <span class="chip reveal"><b>•</b> Docinhos para festa</span>
@@ -273,24 +275,27 @@
   </ul>
 </div></div></div></section>
 
-<!-- ======= RESULTADOS ======= -->
+<!-- ======= DEPOIMENTOS ======= -->
 <style>
-  .res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .res{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 26px;box-shadow:var(--shadow-sm);text-align:center;transition:transform .2s ease,box-shadow .2s ease}
-  .res:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-  .res .ic{width:62px;height:62px;border-radius:18px;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--pink),var(--wine));box-shadow:0 10px 22px rgba(122,21,56,.25)}
-  .res .ic svg{width:28px;height:28px;color:#fff}
-  .res h3{font-size:1.18rem;font-weight:700;margin-bottom:8px}
-  .res p{color:var(--muted);font-size:.95rem}
-  @media(max-width:860px){.res-grid{grid-template-columns:1fr}}
+  .deps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .dep{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;box-shadow:var(--shadow-sm)}
+  .dep .stars{color:var(--gold);letter-spacing:2px;margin-bottom:10px}
+  .dep p{font-size:.98rem;margin-bottom:16px}
+  .dep .who{display:flex;align-items:center;gap:11px}
+  .dep .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(120deg,var(--pink),var(--wine));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+  .dep .who b{display:block;font-size:.92rem}
+  .dep .who span{font-size:.8rem;color:var(--muted)}
+  .ilustr{text-align:center;color:var(--muted);font-size:.78rem;margin-top:18px;font-style:italic}
+  @media(max-width:860px){.deps{grid-template-columns:1fr}}
 </style>
 <section class="sec"><div class="wrap">
-  <div class="sec-head reveal"><span class="eyebrow">Resultados</span><h2>A profissionalização que faltava</h2><p>O que muda no seu dia a dia quando a sua confeitaria passa a ter uma plataforma de verdade.</p></div>
-  <div class="res-grid">
-    <div class="res reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="m8 11 2.5 2.5L16 8"/></svg></div><h3>Mais organização</h3><p>Encomendas, pagamentos e produção num só lugar — você para de se perder nos pedidos espalhados pelo WhatsApp.</p></div>
-    <div class="res reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.1 4.3 4.7.7-3.4 3.3.8 4.7L12 13.9 7.8 16l.8-4.7L5.2 8l4.7-.7z"/></svg></div><h3>Mais profissionalismo</h3><p>Uma loja com a sua marca passa confiança e faz o cliente levar o seu trabalho a sério.</p></div>
-    <div class="res reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div><h3>Mais controle do lucro</h3><p>Faturamento, gastos e estoque na palma da mão: você sabe exatamente quanto ganha a cada mês.</p></div>
+  <div class="sec-head reveal"><span class="eyebrow">Depoimentos</span><h2>A profissionalização que faltava</h2><p>Veja como ficaria a experiência de quem usa o Sabor na Medida.</p></div>
+  <div class="deps">
+    <div class="dep reveal"><div class="stars">★★★★★</div><p>"Organizei minhas encomendas e parei de me perder nos pedidos do WhatsApp. Minha loja ficou com a minha cara."</p><div class="who"><div class="av">M</div><div><b>Mariana S.</b><span>Confeitaria artesanal</span></div></div></div>
+    <div class="dep reveal"><div class="stars">★★★★★</div><p>"Agora meu cliente paga no Pix e acompanha tudo pelo chat. Passei a parecer muito mais profissional."</p><div class="who"><div class="av">J</div><div><b>Juliana A.</b><span>Bolos e doces</span></div></div></div>
+    <div class="dep reveal"><div class="stars">★★★★★</div><p>"O controle de lucro e estoque mudou meu negócio. Enfim sei quanto realmente ganho em cada mês."</p><div class="who"><div class="av">P</div><div><b>Patrícia G.</b><span>Padaria & confeitaria</span></div></div></div>
   </div>
+  <p class="ilustr">Depoimentos ilustrativos, para demonstração.</p>
 </div></section>
 
 <!-- ======= CTA ======= -->
@@ -332,7 +337,7 @@
     <details><summary>O meu cliente precisa baixar algum app?</summary><p>Não. A loja abre direto no navegador — no celular, no tablet ou no computador. No celular, ainda dá pra instalar na tela inicial com um toque, como um aplicativo.</p></details>
     <details><summary>Dá pra usar a minha logo e as minhas cores?</summary><p>Sim! A loja fica com a sua identidade: logo, cores e o nome da sua confeitaria. Também é possível ter um domínio próprio.</p></details>
     <details><summary>Como recebo os pagamentos?</summary><p>Pela sua própria chave Pix, que aparece pro cliente com QR Code. O valor cai direto na sua conta, sem comissão por venda.</p></details>
-    <details><summary>Serve pra padaria também?</summary><p>Sim. Além de confeitarias, atende padarias, doceiras e qualquer negócio que venda bolos, doces e sobremesas por pronta entrega ou encomenda.</p></details>
+    <details><summary>Serve pra padaria ou cafeteria também?</summary><p>Sim. Além de confeiteiros(as) e confeitarias, atende padarias, cafeterias, doceiras e qualquer negócio que venda bolos, doces e sobremesas por pronta entrega ou encomenda.</p></details>
   </div>
 </div></section>
 
@@ -353,8 +358,8 @@
 <footer class="foot"><div class="wrap">
   <div class="foot-in">
     <div style="max-width:340px">
-      <a class="brand" href="#top" style="color:var(--ink)"><img src="logo-full.png" alt="Sabor na Medida" style="height:34px;width:auto;border-radius:0;box-shadow:none"></a>
-      <p>A plataforma completa para confeitarias e padarias venderem online — com a sua marca, do catálogo ao Pix.</p>
+      <a class="brand" href="#top" style="color:var(--ink)"><img src="logo.png" alt="" style="width:40px;height:40px;border-radius:11px"><b>Sabor na <span class="m">Medida</span></b></a>
+      <p>A plataforma completa para confeitarias, padarias e cafeterias venderem online — com a sua marca, do catálogo ao Pix.</p>
     </div>
     <div class="foot-links">
       <div><b>Plataforma</b><a href="#recursos">Recursos</a><a href="#como">Como funciona</a><a href="https://sabornamedida.app.br/?loja=sabor-na-medida" target="_blank" rel="noopener">Demonstração</a></div>
