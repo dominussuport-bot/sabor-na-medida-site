@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Sabor na Medida — Plataforma para confeitarias, padarias e cafeterias</title>
-<meta name="claude:search" content="Landing page do Sabor na Medida, uma plataforma online para confeiteiros, confeitarias, padarias, cafeterias e doceiras venderem pela internet. Apresenta recursos como catálogo digital, encomendas, pagamento por Pix, chat com o cliente, controle financeiro e de estoque. Site de marketing com hero, lista de recursos, como funciona, público-alvo, depoimentos e chamada para ação, no estilo de uma página de produto SaaS, em tons de rosa e dourado.">
+<meta name="claude:search" content="Landing page do Sabor na Medida, uma plataforma online para confeiteiros, confeitarias, padarias, cafeterias e doceiras venderem pela internet. Apresenta recursos como catálogo digital, encomendas, pagamento por Pix, chat com o cliente, controle financeiro e de estoque. Site de marketing com hero, lista de recursos, como funciona, público-alvo e chamada para ação, no estilo de uma página de produto SaaS, em tons de rosa e dourado.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A plataforma completa para a sua confeitaria, padaria ou cafeteria vender online: catálogo, encomendas, Pix, chat, estoque e controle do seu lucro — com a sua marca.">
 <meta name="color-scheme" content="light">
@@ -63,6 +63,7 @@
     <a class="brand" href="#top"><img src="logo-full.png" alt="Sabor na Medida"></a>
     <nav class="nav-links">
       <a href="#recursos">Recursos</a>
+      <a href="#video">Vídeo</a>
       <a href="#como">Como funciona</a>
       <a href="#publico">Para quem é</a>
       <a href="#faq">Dúvidas</a>
@@ -150,6 +151,23 @@
   .strip .l{font-size:.85rem;opacity:.9;margin-top:2px}
   @media(max-width:720px){.strip-in{grid-template-columns:1fr 1fr;gap:22px}}
 </style>
+<!-- ======= VÍDEO ======= -->
+<style>
+  .vwrap{max-width:384px;margin:6px auto 0}
+  .vframe{position:relative;aspect-ratio:4/5;border-radius:26px;overflow:hidden;background:#2b1119;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .vframe video{width:100%;height:100%;object-fit:cover;display:block}
+  .vnote{text-align:center;color:var(--muted);font-size:.86rem;margin-top:14px}
+</style>
+<section class="sec" id="video"><div class="wrap">
+  <div class="sec-head reveal"><span class="eyebrow">Veja em ação</span><h2>O Sabor na Medida em menos de 1 minuto</h2><p>Do catálogo ao Pix: veja como fica a sua loja — com a sua marca, na tela do seu cliente.</p></div>
+  <div class="vwrap reveal">
+    <div class="vframe">
+      <video src="apresentacao.mp4" poster="video-poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
+    </div>
+    <p class="vnote">Toque no vídeo para ativar o som e ver em tela cheia.</p>
+  </div>
+</div></section>
+
 <section class="strip"><div class="wrap strip-in">
   <div class="reveal"><div class="n">8+</div><div class="l">recursos num só app</div></div>
   <div class="reveal"><div class="n">0%</div><div class="l">de comissão por venda</div></div>
@@ -274,29 +292,6 @@
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><div><b>Seus dados, só seus</b><span>Cada negócio com a sua loja, seus produtos e seus clientes, de forma independente.</span></div></li>
   </ul>
 </div></div></div></section>
-
-<!-- ======= DEPOIMENTOS ======= -->
-<style>
-  .deps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .dep{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;box-shadow:var(--shadow-sm)}
-  .dep .stars{color:var(--gold);letter-spacing:2px;margin-bottom:10px}
-  .dep p{font-size:.98rem;margin-bottom:16px}
-  .dep .who{display:flex;align-items:center;gap:11px}
-  .dep .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(120deg,var(--pink),var(--wine));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
-  .dep .who b{display:block;font-size:.92rem}
-  .dep .who span{font-size:.8rem;color:var(--muted)}
-  .ilustr{text-align:center;color:var(--muted);font-size:.78rem;margin-top:18px;font-style:italic}
-  @media(max-width:860px){.deps{grid-template-columns:1fr}}
-</style>
-<section class="sec"><div class="wrap">
-  <div class="sec-head reveal"><span class="eyebrow">Depoimentos</span><h2>A profissionalização que faltava</h2><p>Veja como ficaria a experiência de quem usa o Sabor na Medida.</p></div>
-  <div class="deps">
-    <div class="dep reveal"><div class="stars">★★★★★</div><p>"Organizei minhas encomendas e parei de me perder nos pedidos do WhatsApp. Minha loja ficou com a minha cara."</p><div class="who"><div class="av">M</div><div><b>Mariana S.</b><span>Confeitaria artesanal</span></div></div></div>
-    <div class="dep reveal"><div class="stars">★★★★★</div><p>"Agora meu cliente paga no Pix e acompanha tudo pelo chat. Passei a parecer muito mais profissional."</p><div class="who"><div class="av">J</div><div><b>Juliana A.</b><span>Bolos e doces</span></div></div></div>
-    <div class="dep reveal"><div class="stars">★★★★★</div><p>"O controle de lucro e estoque mudou meu negócio. Enfim sei quanto realmente ganho em cada mês."</p><div class="who"><div class="av">P</div><div><b>Patrícia G.</b><span>Padaria & confeitaria</span></div></div></div>
-  </div>
-  <p class="ilustr">Depoimentos ilustrativos, para demonstração.</p>
-</div></section>
 
 <!-- ======= CTA ======= -->
 <style>
